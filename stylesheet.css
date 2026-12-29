@@ -46,7 +46,7 @@ position: absolute;
 left: 10px; top: 190px;
 width: 100px; height: 100px;
 
- img, video, iframe {
+ img, video, iframe, border {
   max-width: 100%;
   height: auto;
  }
